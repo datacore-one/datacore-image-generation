@@ -1,6 +1,5 @@
 # Presentation image prompts — example.
 # Copy to presentation-prompts.yaml (untracked) and write your own slides.
-# Read by scripts/generate-presentation.py and generate-presentation-midjourney.py.
 
 title: "Example Talk"
 date: "2026-01-01"
